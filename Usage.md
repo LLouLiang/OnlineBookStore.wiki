@@ -1,10 +1,15 @@
 Example Endpoints:
 
-# Books Management: Add a book: POST /books Get all books: GET /books
+# Books Management: 
+Add a book: POST /books 
+Get all books: GET /books
 
-# Shopping Cart: Add a book to cart: POST /shoppingcart/add/{shoppingCartId}/{bookId}/{quantity} Get cart details: GET /shoppingcart/{shoppingCartId}
+# Shopping Cart: 
+Add a book to cart: POST /shoppingcart/add/{shoppingCartId}/{bookId}/{quantity} 
+Get cart details: GET /shoppingcart/{shoppingCartId}
 
-Checkout: Calculate total: GET /checkout/{shoppingCartId}/total
+# Checkout: 
+Calculate total: GET /checkout/{shoppingCartId}/total
 
 # Auth: 
 Register: POST /Auth/register sample payload '{"username": "test", "firstName": "test","lastName": "test","email": "[test@sample.com](mailto:test@sample.com)","password": "Pas@w0rd1"}' 
